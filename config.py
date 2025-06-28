@@ -59,9 +59,9 @@ URL_PATTERN = re.compile(
 
 # Image URLs for command responses
 # Use more reliable URLs or set to None to use text-only fallback
-START_IMG_URL = os.getenv("START_IMG_URL", "https://graph.org/file/c258bb6946a7d84491525-dad683e5936802f49a.jpg")  # Default bot icon
-HELP_IMG_URL = os.getenv("HELP_IMG_URL", "https://graph.org/file/78c594a7c060847a507e6-065e4e51abaa8f66b6.jpg")  # Default help icon
-CONFIG_IMG_URL = os.getenv("CONFIG_IMG_URL", "https://graph.org/file/78c594a7c060847a507e6-065e4e51abaa8f66b6.jpg")  # Default settings icon
+START_IMG_URL = os.getenv("START_IMG_URL", "https://files.catbox.moe/t2x8in.jpg")  # Default bot icon
+HELP_IMG_URL = os.getenv("HELP_IMG_URL", "https://files.catbox.moe/m78dkp.jpg")  # Default help icon
+CONFIG_IMG_URL = os.getenv("CONFIG_IMG_URL", "https://files.catbox.moe/257jgn.jpg")  # Default settings icon
 
 # Owner username - for owner button (add @ symbol if needed)
 BOT_OWNER_USERNAME = os.getenv("OWNER_USERNAME", "Forever_Crush")
