@@ -61,7 +61,7 @@ async def start_handler(client: Client, message):
             reply_markup=InlineKeyboardMarkup([
                 [InlineKeyboardButton("➕ ᴀᴅᴅ ᴍᴇ ᴛᴏ ʏᴏᴜʀ ɢʀᴏᴜᴘ", url=add_url)],
                 [
-                    InlineKeyboardButton("🛠️ sᴜᴘᴘᴏʀᴛ", url="https://t.me/Crush_Forever"),
+                    InlineKeyboardButton("🛠️ sᴜᴘᴘᴏʀᴛ", url="https://t.me/ll_KHAYALI_PULAO_ll"),
                     InlineKeyboardButton("🧑‍💻 ᴏᴡɴᴇʀ", url=f"https://t.me/{BOT_OWNER_USERNAME}" if BOT_OWNER_USERNAME else f"tg://user?id={BOT_OWNER}")
                 ],
                 [InlineKeyboardButton("🗑️ ᴄʟᴏsᴇ", callback_data="close")]
@@ -83,7 +83,7 @@ async def start_handler(client: Client, message):
         kb = InlineKeyboardMarkup([
             [InlineKeyboardButton("➕ ᴀᴅᴅ ᴍᴇ ᴛᴏ ʏᴏᴜʀ ɢʀᴏᴜᴘ", url=add_url)],
             [
-                InlineKeyboardButton("🛠️ sᴜᴘᴘᴏʀᴛ", url="https://t.me/Crush_Forever"),
+                InlineKeyboardButton("🛠️ sᴜᴘᴘᴏʀᴛ", url="https://t.me/ll_KHAYALI_PULAO_ll"),
                 InlineKeyboardButton("🧑‍💻 ᴏᴡɴᴇʀ", url=f"https://t.me/{BOT_OWNER_USERNAME}" if BOT_OWNER_USERNAME else f"tg://user?id={BOT_OWNER}")
             ],
             [InlineKeyboardButton("🗑️ ᴄʟᴏsᴇ", callback_data="close")]
