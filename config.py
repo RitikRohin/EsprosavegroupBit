@@ -64,4 +64,4 @@ HELP_IMG_URL = os.getenv("HELP_IMG_URL", "https://files.catbox.moe/m78dkp.jpg") 
 CONFIG_IMG_URL = os.getenv("CONFIG_IMG_URL", "https://files.catbox.moe/257jgn.jpg")  # Default settings icon
 
 # Owner username - for owner button (add @ symbol if needed)
-BOT_OWNER_USERNAME = os.getenv("OWNER_USERNAME", "Forever_Crush")
+BOT_OWNER_USERNAME = os.getenv("OWNER_USERNAME", "l_HEART_BEAT_l")
